@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1217" />
+    <meta
+      name="description"
+      content="Гамбит — тренажёр шахматных задач и эндшпилей: тактика, пешечные и ладейные окончания."
+    />
+    <title>Гамбит — тренажёр шахматных задач</title>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('gambit.theme');
+          if (saved !== 'light' && saved !== 'dark') {
+            saved = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+          }
+          document.documentElement.dataset.theme = saved;
+        } catch (error) {
+          document.documentElement.dataset.theme = 'dark';
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

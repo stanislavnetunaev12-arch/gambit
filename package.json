@@ -1,0 +1,35 @@
+{
+  "name": "gambit-chess-trainer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Тренажёр шахматных задач и эндшпилей",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:server": "node --watch server/src/index.js",
+    "dev:client": "vite",
+    "build": "tsc --noEmit -p client/tsconfig.json && vite build",
+    "start": "node server/src/index.js",
+    "seed": "node server/src/seed.js --force",
+    "verify": "node server/src/verify.js",
+    "smoke": "node scripts/smoke-test.mjs"
+  },
+  "dependencies": {
+    "chess.js": "^1.4.0",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}
