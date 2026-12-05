@@ -317,6 +317,21 @@ fly deploy
 
 ### Render
 
+**Уже развёрнуто:**
+
+- URL: <https://gambit-xfzp.onrender.com>
+- Service ID: `srv-dc9sfsd9el5s73ffgff0`
+- Регион Frankfurt, план Free, репозиторий публичный.
+- Build: `npm ci && npm run build`, Start: `npm start`, healthcheck: `/api/health`.
+
+Передеплой после изменений:
+
+```bash
+render deploys create srv-dc9sfsd9el5s73ffgff0
+```
+
+Ручной вариант:
+
 1. **New → Web Service**, подключите GitHub-репозиторий.
 2. Build Command: `npm ci && npm run build`.
 3. Start Command: `npm start`.
